@@ -1,0 +1,33 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Caching databases
+release_notes_cache.json
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Flask / Development
+instance/
+.webassets-cache
+.env
+.flaskenv
+
+# IDE and Project Settings
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# OS Files
+.DS_Store
+Thumbs.db
